@@ -1,0 +1,6 @@
+{
+  "name": "PokéSHA Workbench",
+  "description": "Deterministic string-to-character, SHA-256 digest, and Pokémon name, species, and typing compiler backed by the cristobalmitchell/pokedex dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
